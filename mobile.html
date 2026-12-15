@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Радио Шант · Мобильная версия</title>
+  <link rel="icon" href="./wave.svg">
+  <style>*{box-sizing:border-box}body{background:radial-gradient(at 50% 15%,#413454,#140f20 75%);place-items:center;min-height:100dvh;margin:0;display:grid}iframe{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;background:#100d18;border:0;width:100%;height:100dvh}@media (width>=560px) and (height>=570px){iframe{border-radius:36px;width:390px;height:min(844px,100dvh - 48px);box-shadow:0 0 0 6px #08080a,0 0 0 8px #61566e,0 30px 100px #0007}}</style>
+</head>
+<body>
+  <iframe title="Радио Шант" allow="fullscreen; autoplay; encrypted-media; picture-in-picture"></iframe>
+  <script>document.querySelector('iframe').src = new URLSearchParams(location.search).get('demo') === '1' ? './?demo=1' : './'</script>
+</body>
+</html>
